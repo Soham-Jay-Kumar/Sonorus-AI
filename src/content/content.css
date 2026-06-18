@@ -1,0 +1,25 @@
+@import '../index.css';
+
+:host {
+  all: initial;
+  font-family: Inter, system-ui, sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+
+  --sonorus-bg: #0f172a;
+  --sonorus-surface: #1e293b;
+  --sonorus-border: #334155;
+  --sonorus-text: #ffffff;
+  --sonorus-text-rgb: 255 255 255;
+  --sonorus-explanation: #ffffff;
+  --sonorus-explanation-rgb: 255 255 255;
+  --sonorus-muted: #cbd5e1;
+  --sonorus-muted-rgb: 203 213 225;
+  --sonorus-accent: #6366f1;
+  --sonorus-accent-hover: #4f46e5;
+  --sonorus-error-bg: rgba(239, 68, 68, 0.12);
+  --sonorus-error-border: rgba(239, 68, 68, 0.35);
+  --sonorus-error-title: #fecaca;
+  --sonorus-error-text: rgba(254, 202, 202, 0.85);
+  --sonorus-shadow: rgba(0, 0, 0, 0.4);
+}
